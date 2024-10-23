@@ -13,7 +13,7 @@ Welcome to SpacemiT linux wiki!
 |-
 | GPIO || 09/04,2024 || Review || [https://lore.kernel.org/all/20240904-03-k1-gpio-v1-0-6072ebeecae0@gentoo.org/ v1, 09/04,2024] || N/A || dlan ||
 |-
-| Clock || Example || Example || x || N/A || -
+| Clock || 08/31,2024 || Review || [https://lore.kernel.org/all/SEYPR01MB4221829A2CD4D4C1704BABD7D7602@SEYPR01MB4221.apcprd01.prod.exchangelabs.com/ v2, 09/16,2024] || N/A || haylen ||
 |-
 | Reset || N/A || N/A || x || N/A || -
 |-
