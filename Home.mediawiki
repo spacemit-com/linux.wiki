@@ -15,9 +15,9 @@ Welcome to SpacemiT linux wiki!
 |-
 | Clock || 08/31,2024 || Review || [https://lore.kernel.org/all/SEYPR01MB4221829A2CD4D4C1704BABD7D7602@SEYPR01MB4221.apcprd01.prod.exchangelabs.com/ v2, 09/16,2024] || N/A || haylen ||
 |-
-| Reset || N/A || N/A || x || N/A || -
+| Reset || N/A || N/A || x || N/A || - ||
 |-
-| I2C || Example || Example || x || N/A || -
+| I2C || m/d,y || N/A || x || N/A || - ||
 |-
-| PWM || Example || Example || x || N/A || -
+| PWM || m/d,y || N/A || x || N/A || - ||
 |}
