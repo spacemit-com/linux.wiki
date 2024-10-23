@@ -1,5 +1,12 @@
 Welcome to SpacemiT linux wiki!
 
+Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
+
+== Branch Management ==
+
+* fixes    : for bug fixes
+* for-next : for accepting new features
+
 == Upstream Status ==
 
 {| class="wikitable" style="margin:auto" 
