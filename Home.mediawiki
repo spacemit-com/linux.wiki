@@ -7,6 +7,8 @@ Welcome to SpacemiT linux wiki!
 |-
 ! Component !! Submitted !! Status !! Link !! Accept !! Owner !! Comments
 |-
+!colspan="7" | Phase one
+|-
 | Basic DT || 06/17,2024 || Review || [https://lore.kernel.org/all/20240730-k1-01-basic-dt-v5-0-98263aae83be@gentoo.org/ v5, 07/30,2024] || N/A || dlan ||
 |-
 | Pinctrl || 07/19,2024 || '''Merged''' || [https://lore.kernel.org/all/20241016-02-k1-pinctrl-v5-0-03d395222e4f@gentoo.org/ v5, 10/19,2024] || v6.13 || dlan ||
@@ -17,7 +19,7 @@ Welcome to SpacemiT linux wiki!
 |-
 | Reset || m/d || N/A || x || N/A || - ||
 |-
-| Regulator || m/d || N/A || x || N/A || - ||
+| Regulator || m/d || N/A || x || N/A || - || PMU/I2C
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
@@ -29,11 +31,31 @@ Welcome to SpacemiT linux wiki!
 |-
 | SDHC || m/d || N/A || x || N/A || dlan ||
 |-
-| Ethernet || m/d || N/A || x || N/A || - ||
+| GMAC(eth) || m/d || N/A || x || N/A || - ||
 |-
 | USB || m/d || N/A || x || N/A || - ||
 |-
 | PCIe || m/d || N/A || x || N/A || - ||
 |-
+| Timer || m/d || N/A || x || N/A || - ||
+|-
 | SPI || m/d || N/A || x || N/A || - ||
+|-
+| RTC || m/d || N/A || x || N/A || - ||
+|-
+| 1wire || m/d || N/A || x || N/A || - ||
+|-
+| IR || m/d || N/A || x || N/A || - ||
+|-
+| CAN || m/d || N/A || x || N/A || - ||
+|-
+!colspan="7" | Phase two
+|-
+| Display || m/d || N/A || x || N/A || - ||
+|-
+| Audio || m/d || N/A || x || N/A || - ||
+|-
+| VPU || m/d || N/A || x || N/A || - ||
+|-
+| ISP || m/d || N/A || x || N/A || - ||
 |}
