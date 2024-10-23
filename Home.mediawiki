@@ -1,0 +1,23 @@
+Welcome to SpacemiT linux wiki!
+
+== Upstream Status ==
+
+{| class="wikitable" style="margin:auto"
+|+ Spacemit K1 SoC
+|-
+! Component !! Submitted !! Status !! Link !! Accept !! Owner !! Comments
+|-
+| Basic DT || 06/17,2024 || Review || [https://lore.kernel.org/all/20240730-k1-01-basic-dt-v5-0-98263aae83be@gentoo.org/ v5, 07/30,2024] || N/A || dlan ||
+|-
+| Pinctrl || 07/19,2024 || Merged || [https://lore.kernel.org/all/20241016-02-k1-pinctrl-v5-0-03d395222e4f@gentoo.org/ v5, 10/19,2024] || v6.13 || dlan ||
+|-
+| GPIO || 09/04,2024 || Review || [https://lore.kernel.org/all/20240904-03-k1-gpio-v1-0-6072ebeecae0@gentoo.org/ v1, 09/04,2024] || N/A || dlan ||
+|-
+| Clock || Example || Example || x || N/A || -
+|-
+| Reset || N/A || N/A || x || N/A || -
+|-
+| I2C || Example || Example || x || N/A || -
+|-
+| PWM || Example || Example || x || N/A || -
+|}
