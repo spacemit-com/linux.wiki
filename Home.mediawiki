@@ -20,4 +20,8 @@ Welcome to SpacemiT linux wiki!
 | I2C || m/d,y || N/A || x || N/A || - ||
 |-
 | PWM || m/d,y || N/A || x || N/A || - ||
+|-
+| eMMC || m/d,y || N/A || x || N/A || dlan ||
+|-
+| SDHC || m/d,y || N/A || x || N/A || dlan ||
 |}
