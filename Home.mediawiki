@@ -30,7 +30,7 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
-| I2C || 10/15,2024 || Review || [https://lore.kernel.org/all/20241015075134.1449458-1-TroyMitchell988@gmail.com v1, 10/15,2024] || N/A || troy ||
+| I2C || 10/15,2024 || Review || [https://lore.kernel.org/all/20241112-k1-i2c-master-v3-0-5005b70dc208@gmail.com v3, 11/12,2024] || N/A || troy ||
 |-
 | PWM || m/d || N/A || x || N/A || - ||
 |-
