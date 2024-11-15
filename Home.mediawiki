@@ -24,9 +24,9 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | Clock || 08/31,2024 || Review || [https://lore.kernel.org/all/SEYPR01MB4221829A2CD4D4C1704BABD7D7602@SEYPR01MB4221.apcprd01.prod.exchangelabs.com/ v2, 09/16,2024] || N/A || haylen ||
 |-
-| Reset || m/d || N/A || x || N/A || - ||
+| Reset || m/d || WIP || x || N/A || igor ||
 |-
-| Regulator || m/d || N/A || x || N/A || - || PMU/I2C
+| Regulator || m/d || WIP || x || N/A || troy || PMU/I2C
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
@@ -34,13 +34,13 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | PWM || m/d || N/A || x || N/A || - ||
 |-
-| eMMC || m/d || N/A || x || N/A || dlan ||
+| eMMC || m/d || WIP || x || N/A || dlan ||
 |-
 | SDHC || m/d || N/A || x || N/A || dlan ||
 |-
 | GMAC(eth) || m/d || N/A || x || N/A || - ||
 |-
-| USB || m/d || N/A || x || N/A || - ||
+| USB || m/d || WIP || x || N/A || ze ||
 |-
 | PCIe || m/d || N/A || x || N/A || - ||
 |-
