@@ -66,3 +66,24 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | ISP || m/d || N/A || x || N/A || - ||
 |}
+
+
+== Boards ==
+
+* People own different boards, so let's list here
+
+{| class="wikitable" style="margin:auto" 
+!colspan="7" | Spacemit K1 Dev Boards
+|-
+! Boards !! Owner
+|-
+| BananaPi F3 || dlan, haylen, troy
+|-
+| DC-Roma 2 || igor
+|-
+| milkv jupitor(16G) ||  dlan
+|-
+|  milkv jupitor( 8G) || ze
+|-
+|  Sipeed Lichee PI 3A || -
+|}
