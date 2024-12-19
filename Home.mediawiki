@@ -18,11 +18,11 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | Basic DT || 06/17,2024 || Review || [https://lore.kernel.org/all/20240730-k1-01-basic-dt-v5-0-98263aae83be@gentoo.org/ v5, 07/30,2024] || N/A || dlan ||
 |-
-| Pinctrl || 07/19,2024 || '''Merged''' || [https://lore.kernel.org/all/20241016-02-k1-pinctrl-v5-0-03d395222e4f@gentoo.org/ v5, 10/19,2024] || v6.13 || dlan ||
+| Pinctrl || 07/19,2024 || '''Merged''' || [https://lore.kernel.org/all/20241016-02-k1-pinctrl-v5-0-03d395222e4f@gentoo.org/ v5, 10/19,2024] || [https://github.com/torvalds/linux/commit/a83c29e1d145cca5240952100acd1cd60f25fb5f v6.13] || dlan ||
 |-
 | GPIO || 09/04,2024 || Review || [https://lore.kernel.org/all/20240904-03-k1-gpio-v1-0-6072ebeecae0@gentoo.org/ v1, 09/04,2024] || N/A || dlan ||
 |-
-| Clock || 08/31,2024 || Review || [https://lore.kernel.org/all/SEYPR01MB4221829A2CD4D4C1704BABD7D7602@SEYPR01MB4221.apcprd01.prod.exchangelabs.com/ v2, 09/16,2024] || N/A || haylen ||
+| Clock || 08/31,2024 || Review || [https://lore.kernel.org/all/20241126143125.9980-2-heylenay@4d2.org/ v3, 09/16,2024] || N/A || haylen ||
 |-
 | Reset || m/d || WIP || x || N/A || igor ||
 |-
