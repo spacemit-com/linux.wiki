@@ -20,7 +20,7 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | Pinctrl || 07/19,2024 || '''Merged''' || [https://lore.kernel.org/all/20241016-02-k1-pinctrl-v5-0-03d395222e4f@gentoo.org/ v5, 10/19,2024] || [https://github.com/torvalds/linux/commit/a83c29e1d145cca5240952100acd1cd60f25fb5f v6.13] || dlan ||
 |-
-| GPIO || 09/04,2024 || Review || [https://lore.kernel.org/all/20241219-03-k1-gpio-v2-0-28444fd221cd@gentoo.org/ v2, 12/19,2024] || N/A || dlan ||
+| GPIO || 09/04,2024 || Review || [https://lore.kernel.org/all/20241225-03-k1-gpio-v3-0-27bb7b441d62@gentoo.org/ v3, 12/25,2024] || N/A || dlan ||
 |-
 | Clock || 08/31,2024 || Review || [https://lore.kernel.org/all/20241126143125.9980-2-heylenay@4d2.org/ v3, 09/16,2024] || N/A || haylen ||
 |-
