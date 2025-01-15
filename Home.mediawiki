@@ -26,25 +26,9 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | Reset || m/d || WIP || x || N/A || Alex ||
 |-
-| PMIC(p1) || m/d || WIP || x || N/A || Alex ||
-|-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
 | I2C || 10/15,2024 || Review || [https://lore.kernel.org/all/20241112-k1-i2c-master-v3-0-5005b70dc208@gmail.com v3, 11/12,2024] || N/A || troy ||
-|-
-| PWM || m/d || WIP || x || N/A || Alex ||
-|-
-| DMA || m/d || WIP || x || N/A || Alex ||
-|-
-| eMMC || m/d || WIP || x || N/A || dlan ||
-|-
-| SDHC || m/d || N/A || x || N/A || dlan ||
-|-
-| GMAC(eth) || m/d || N/A || x || N/A || - ||
-|-
-| USB || m/d || WIP || x || N/A || ze ||
-|-
-| PCIe || m/d || WIP || x || N/A || Alex ||
 |-
 | Timer || m/d || N/A || x || N/A || - ||
 |-
@@ -56,13 +40,33 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | RTC || m/d || N/A || x || N/A || - ||
 |-
+| PWM || m/d || WIP || x || N/A || Alex ||
+|-
+| DMA || m/d || WIP || x || N/A || Alex ||
+|-
+!colspan="7" | Phase two
+|-
+| PMIC(p1) || m/d || WIP || x || N/A || Alex ||
+|-
+| eMMC || m/d || WIP || x || N/A || dlan ||
+|-
+| SDHC || m/d || N/A || x || N/A || dlan ||
+|-
+| GMAC(eth) || m/d || N/A || x || N/A || - ||
+|-
+| USB2.0 || m/d || WIP || x || N/A || ze ||
+|-
+| USB3.0 || m/d || N/A || x || N/A || - ||
+|-
+| PCIe || m/d || WIP || x || N/A || Alex ||
+|-
 | 1wire || m/d || N/A || x || N/A || - ||
 |-
 | IR || m/d || N/A || x || N/A || - ||
 |-
 | CAN || m/d || N/A || x || N/A || - ||
 |-
-!colspan="7" | Phase two
+!colspan="7" | Phase three
 |-
 | Display || m/d || N/A || x || N/A || - ||
 |-
