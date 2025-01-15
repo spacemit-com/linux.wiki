@@ -24,15 +24,17 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | Clock || 08/31,2024 || Review || [https://lore.kernel.org/all/20250103215636.19967-2-heylenay@4d2.org/ v4, 01/03,2025] || N/A || haylen ||
 |-
-| Reset || m/d || WIP || x || N/A || igor ||
+| Reset || m/d || WIP || x || N/A || Alex ||
 |-
-| Regulator || m/d || WIP || x || N/A || troy || PMU/I2C
+| PMIC(p1) || m/d || WIP || x || N/A || Alex ||
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
 | I2C || 10/15,2024 || Review || [https://lore.kernel.org/all/20241112-k1-i2c-master-v3-0-5005b70dc208@gmail.com v3, 11/12,2024] || N/A || troy ||
 |-
-| PWM || m/d || N/A || x || N/A || - ||
+| PWM || m/d || WIP || x || N/A || Alex ||
+|-
+| DMA || m/d || WIP || x || N/A || Alex ||
 |-
 | eMMC || m/d || WIP || x || N/A || dlan ||
 |-
@@ -42,11 +44,15 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | USB || m/d || WIP || x || N/A || ze ||
 |-
-| PCIe || m/d || N/A || x || N/A || - ||
+| PCIe || m/d || WIP || x || N/A || Alex ||
 |-
 | Timer || m/d || N/A || x || N/A || - ||
 |-
-| SPI || m/d || N/A || x || N/A || - ||
+| UART || m/d || WIP || x || N/A || Alex ||
+|-
+| SPI || m/d || WIP || x || N/A || Alex ||
+|-
+| QSPI || m/d || WIP || x || N/A || Alex ||
 |-
 | RTC || m/d || N/A || x || N/A || - ||
 |-
