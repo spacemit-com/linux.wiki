@@ -64,8 +64,6 @@ Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
 |-
 | PCIe || m/d || WIP || x || N/A || Alex ||
 |-
-| 1wire || m/d || N/A || x || N/A || - ||
-|-
 | IR || m/d || N/A || x || N/A || - ||
 |-
 | CAN || m/d || N/A || x || N/A || - ||
