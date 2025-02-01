@@ -2,9 +2,9 @@ Welcome to SpacemiT linux wiki!
 
 Join IRC channel at "#spacemit" of Libera.chat
 
-or
-
-Contact Yixun Lan <nowiki><dlan@gentoo.org></nowiki> if have question
+Join spacemit@lists.linux.dev mailing list for discussion
+* send subscription to spacemit+subscribe@lists.linux.dev if want to participate
+* check archive at https://lore.kernel.org/spacemit/
 
 == Branch Management ==
 
