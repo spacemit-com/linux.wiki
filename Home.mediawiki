@@ -1,5 +1,9 @@
 Welcome to SpacemiT linux wiki!
 
+This wiki page is dedicated for collecting information about mainline efforts of SpacemiT SoC.
+
+== Communication Resources ==
+
 Join IRC channel at "#spacemit" of Libera.chat
 
 Join spacemit@lists.linux.dev mailing list for discussion
@@ -7,6 +11,9 @@ Join spacemit@lists.linux.dev mailing list for discussion
 * check archive at https://lore.kernel.org/spacemit/
 
 == Branch Management ==
+
+The two branches below will accept patches which sent to SoC tree,
+and eventually included into Linus' tree.
 
 * fixes    : for bug fixes
 * for-next : for accepting new features
