@@ -71,6 +71,10 @@ and eventually included into Linus' tree.
 |-
 | PCIe || m/d || WIP || x || N/A || Alex ||
 |-
+| Cpufreq || m/d || N/A || x || N/A || - ||
+|-
+| reboot || m/d || N/A || x || N/A || - ||
+|-
 | IR || m/d || N/A || x || N/A || - ||
 |-
 | CAN || m/d || N/A || x || N/A || - ||
