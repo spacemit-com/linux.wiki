@@ -39,7 +39,7 @@ and eventually included into Linus' tree.
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
-| I2C || 10/15,2024 || Review || [https://lore.kernel.org/all/20241112-k1-i2c-master-v3-0-5005b70dc208@gmail.com v3, 11/12,2024] || N/A || troy ||
+| I2C || 10/15,2024 || Review || [https://lore.kernel.org/linux-i2c/20241125-k1-i2c-master-v4-0-0f3d5886336b@gmail.com/ v4, 11/25,2024] || N/A || troy ||
 |-
 | Timer || m/d || N/A || x || N/A || - ||
 |-
