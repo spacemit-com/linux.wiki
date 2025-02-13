@@ -59,7 +59,7 @@ and eventually included into Linus' tree.
 |-
 | PMIC(p1) || m/d || WIP || x || N/A || Alex ||
 |-
-| eMMC || m/d || WIP || x || N/A || dlan ||
+| eMMC || 02/13,2025 || Review || [https://lore.kernel.org/spacemit/20250213-20-k1-sdhci-v1-0-1f4362a980cd@gentoo.org/ v1, 02/13,2025] || N/A || dlan ||
 |-
 | SDHC || m/d || N/A || x || N/A || dlan ||
 |-
