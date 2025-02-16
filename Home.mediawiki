@@ -102,9 +102,9 @@ and eventually included into Linus' tree.
 |-
 | DC-Roma 2 || igor
 |-
-| milkv jupitor(16G) ||  dlan
+| milkv jupiter(16G) ||  dlan
 |-
-|  milkv jupitor( 8G) || ze
+|  milkv jupiter( 8G) || ze
 |-
 |  Sipeed Lichee PI 3A || -
 |}
