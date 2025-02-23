@@ -31,7 +31,7 @@ and eventually included into Linus' tree.
 |-
 | Pinctrl || 07/19,2024 || '''Merged''' || [https://lore.kernel.org/all/20241016-02-k1-pinctrl-v5-0-03d395222e4f@gentoo.org/ v5, 10/19,2024] || [https://github.com/torvalds/linux/commit/a83c29e1d145cca5240952100acd1cd60f25fb5f v6.13] || dlan ||
 |-
-| GPIO || 09/04,2024 || Review || [https://lore.kernel.org/spacemit/20250217-03-k1-gpio-v5-0-2863ec3e7b67@gentoo.org/ v5, 02/17,2025] || N/A || dlan ||
+| GPIO || 09/04,2024 || Review || [https://lore.kernel.org/spacemit/20250223-03-k1-gpio-v6-0-db2e4adeef1c@gentoo.org/ v6, 02/23,2025] || N/A || dlan ||
 |-
 | Clock || 08/31,2024 || Review || [https://lore.kernel.org/all/20250103215636.19967-2-heylenay@4d2.org/ v4, 01/03,2025] || N/A || haylen ||
 |-
