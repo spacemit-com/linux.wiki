@@ -18,6 +18,10 @@ and eventually included into Linus' tree.
 * fixes    : for bug fixes
 * for-next : for accepting new features
 
+The branch starting with 'k1/' prefix are used for testing only, it's not a stable or permanent branch.
+
+* k1/*     : will be rebased or removed in future!!
+
 == Upstream Status ==
 
 {| class="wikitable" style="margin:auto" 
