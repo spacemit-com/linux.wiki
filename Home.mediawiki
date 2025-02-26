@@ -67,7 +67,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | SDHCI(SD/SDIO) || m/d || N/A || x || N/A || dlan ||
 |-
-| GMAC(eth) || m/d || N/A || x || N/A || - ||
+| GMAC(eth) || m/d || WIP || x || N/A || dlan ||
 |-
 | USB2.0 || m/d || WIP || x || N/A || ze ||
 |-
