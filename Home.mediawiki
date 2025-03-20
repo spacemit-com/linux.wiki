@@ -37,13 +37,13 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | GPIO || 09/04,2024 || Review || [https://lore.kernel.org/spacemit/20250226-03-k1-gpio-v7-0-be489c4a609b@gentoo.org/ v7, 02/26,2025] || N/A || dlan ||
 |-
-| Clock || 08/31,2024 || Review || [https://lore.kernel.org/all/20250103215636.19967-2-heylenay@4d2.org/ v4, 01/03,2025] || N/A || haylen ||
+| Clock || 08/31,2024 || Review || [https://lore.kernel.org/all/20250306175750.22480-2-heylenay@4d2.org/ v5, 03/06,2025] || N/A || haylen ||
 |-
-| Reset || m/d || WIP || x || N/A || Alex ||
+| Reset || 03/20,2025 || Review || [https://lore.kernel.org/all/20250320194449.510569-1-elder@riscstar.com v1, 03/20,2025] || N/A || Alex ||
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
-| I2C || 10/15,2024 || Review || [https://lore.kernel.org/linux-i2c/20241125-k1-i2c-master-v4-0-0f3d5886336b@gmail.com/ v4, 11/25,2024] || N/A || troy ||
+| I2C || 10/15,2024 || '''Merged'''  || [https://lore.kernel.org/linux-i2c/20250319-k1-i2c-master-v8-0-013e2df2b78d@gmail.com/ v8, 03/19,2025] || N/A || troy ||
 |-
 | Timer || m/d || N/A || x || N/A || - ||
 |-
