@@ -79,8 +79,6 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | IR || m/d || N/A || x || N/A || - ||
 |-
-| CAN || m/d || N/A || x || N/A || - ||
-|-
 !colspan="7" | Phase three
 |-
 | Display || m/d || N/A || x || N/A || - ||
