@@ -57,7 +57,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | RTC || m/d || N/A || x || N/A || - ||
 |-
-| DMA || m/d || WIP || x || N/A || Alex ||
+| DMA || m/d || WIP || x || N/A || Guodong ||
 |-
 !colspan="7" | Phase two
 |-
