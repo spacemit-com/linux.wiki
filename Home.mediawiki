@@ -33,7 +33,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | Basic DT || 06/17,2024 || '''Merged''' || [https://lore.kernel.org/all/20240730-k1-01-basic-dt-v5-0-98263aae83be@gentoo.org/ v5, 07/30,2024] || [https://github.com/torvalds/linux/commit/0bcf3ac14626f1c174c262834656603769579497 v6.14] || dlan ||
 |-
-| Memory Bus || 06/17,2025 || Review || [https://lore.kernel.org/all/20250617-k1-dma-buses-rfc-wip-v1-1-c8ec192fbf58@iscas.ac.cn/ v1, 06/17,2025] || N/A || Vivian Wang ||
+| Memory Bus || 06/17,2025 || Review || [https://lore.kernel.org/all/20250617-k1-dma-buses-rfc-wip-v1-1-c8ec192fbf58@iscas.ac.cn/ v1, 06/17,2025] || N/A || Vivian 'dram' Wang ||
 |-
 | Pinctrl || 07/19,2024 || '''Merged''' || [https://lore.kernel.org/all/20241016-02-k1-pinctrl-v5-0-03d395222e4f@gentoo.org/ v5, 10/19,2024] || [https://github.com/torvalds/linux/commit/a83c29e1d145cca5240952100acd1cd60f25fb5f v6.13] || dlan ||
 |-
