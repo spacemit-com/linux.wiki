@@ -65,11 +65,11 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | PMIC(p1) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250613210150.1468845-2-elder@riscstar.com/ v1, 06/13,2025] || N/A || Alex ||
 |-
-| SDHCI(eMMC) || 02/13,2025 || Merged || [https://lore.kernel.org/spacemit/20250509-20-k1-sdhci-v3-0-526c35feaa20@gentoo.org/ v3, 05/09,2025] || N/A || dlan ||
+| SDHCI(eMMC) || 02/13,2025 || '''Merged''' || [https://lore.kernel.org/spacemit/20250509-20-k1-sdhci-v3-0-526c35feaa20@gentoo.org/ v3, 05/09,2025] || N/A || dlan ||
 |-
 | SDHCI(SD/SDIO) || m/d || N/A || x || N/A || dlan ||
 |-
-| GMAC(eth) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250613-net-k1-emac-v1-1-cc6f9e510667@iscas.ac.cn/ v1, 06/15,2025] || N/A || Vivian Wang ||
+| GMAC(eth) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250613-net-k1-emac-v1-1-cc6f9e510667@iscas.ac.cn/ v1, 06/15,2025] || N/A || Vivian 'dram' Wang ||
 |-
 | USB2.0 || m/d || WIP || x || N/A || ze ||
 |-
