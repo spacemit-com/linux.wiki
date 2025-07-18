@@ -33,7 +33,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | Basic DT || 06/17,2024 || '''Merged''' || [https://lore.kernel.org/all/20240730-k1-01-basic-dt-v5-0-98263aae83be@gentoo.org/ v5, 07/30,2024] || [https://github.com/torvalds/linux/commit/0bcf3ac14626f1c174c262834656603769579497 v6.14] || dlan ||
 |-
-| Memory Bus || 06/17,2025 || Review || [https://lore.kernel.org/all/20250617-k1-dma-buses-rfc-wip-v1-1-c8ec192fbf58@iscas.ac.cn/ v1, 06/17,2025] || N/A || Vivian 'dram' Wang ||
+| Memory Bus || 06/17,2025 || '''Merged''' || [https://lore.kernel.org/all/20250623-k1-dma-buses-rfc-wip-v1-0-c0144082061f@iscas.ac.cn v1, 06/23,2025] || N/A || dram ||
 |-
 | Pinctrl || 07/19,2024 || '''Merged''' || [https://lore.kernel.org/all/20241016-02-k1-pinctrl-v5-0-03d395222e4f@gentoo.org/ v5, 10/19,2024] || [https://github.com/torvalds/linux/commit/a83c29e1d145cca5240952100acd1cd60f25fb5f v6.13] || dlan ||
 |-
@@ -41,7 +41,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | Clock || 08/31,2024 || '''Merged'''  || [https://lore.kernel.org/all/20250416135406.16284-1-heylenay@4d2.org/ v8, 04/16,2025] || N/A || haylen ||
 |-
-| Reset || 03/20,2025 || Review || [https://lore.kernel.org/all/20250613011139.1201702-2-elder@riscstar.com/ v11, 06/12,2025] || N/A || Alex ||
+| Reset || 03/20,2025 || '''Merged''' || [https://lore.kernel.org/all/20250702113709.291748-1-elder@riscstar.com v12, 07/02,2025] || N/A || Alex ||
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
@@ -69,7 +69,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | SDHCI(SD/SDIO) || m/d || N/A || x || N/A || dlan ||
 |-
-| GMAC(eth) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250613-net-k1-emac-v1-1-cc6f9e510667@iscas.ac.cn/ v1, 06/15,2025] || N/A || Vivian 'dram' Wang ||
+| GMAC(eth) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250703-net-k1-emac-v4-0-686d09c4cfa8@iscas.ac.cn/ v4, 07/03,2025] || N/A || dram ||
 |-
 | USB2.0 || m/d || WIP || x || N/A || ze ||
 |-
