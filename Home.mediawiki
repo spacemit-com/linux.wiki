@@ -85,7 +85,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | Display || m/d || N/A || x || N/A || - ||
 |-
-| Audio || m/d || N/A || x || N/A || - ||
+| Audio || m/d || WIP || x || N/A || Troy ||
 |}
 
 
