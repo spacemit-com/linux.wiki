@@ -75,7 +75,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | USB3.0 || 04/07,2025 || Review || [https://lore.kernel.org/all/20250407-b4-k1-usb3-v3-2-v1-0-bf0bcc41c9ba@whut.edu.cn/ v1, 04/07,2025] || N/A || Ze ||
 |-
-| PCIe || m/d || WIP || x || N/A || Alex ||
+| PCIe || 08/13,2025 || Review || [https://lore.kernel.org/all/20250813184701.2444372-1-elder@riscstar.com v1, 08/13,2025] || N/A || Alex ||
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
