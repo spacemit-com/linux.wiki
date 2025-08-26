@@ -63,13 +63,13 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 !colspan="7" | Phase two
 |-
-| PMIC(p1) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250813024509.2325988-1-elder@riscstar.com v12, 08/13,2025] || N/A || Alex ||
+| PMIC(p1) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250825172057.163883-1-elder@riscstar.com v13, 08/25,2025] || N/A || Alex ||
 |-
 | SDHCI(eMMC) || 02/13,2025 || '''Merged''' || [https://lore.kernel.org/spacemit/20250509-20-k1-sdhci-v3-0-526c35feaa20@gentoo.org/ v3, 05/09,2025] || N/A || dlan ||
 |-
 | SDHCI(SD/SDIO) || m/d || N/A || x || N/A || dlan ||
 |-
-| GMAC(eth) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250812-net-k1-emac-v5-0-dd17c4905f49@iscas.ac.cn v5, 08/12,2025] || N/A || dram ||
+| GMAC(eth) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250826-net-k1-emac-v7-0-5bc158d086ae@iscas.ac.cn v7, 08/26,2025] || N/A || dram ||
 |-
 | USB2.0 || m/d || WIP || x || N/A || ze ||
 |-
