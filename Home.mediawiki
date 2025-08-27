@@ -83,9 +83,13 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 !colspan="7" | Phase three
 |-
+| Audio || m/d || WIP || x || N/A || Troy ||
+|-
 | Display || m/d || N/A || x || N/A || - ||
 |-
-| Audio || m/d || WIP || x || N/A || Troy ||
+| GPU || m/d || N/A || x || N/A || - ||
+|-
+| NPU || m/d || N/A || x || N/A || - ||
 |}
 
 
