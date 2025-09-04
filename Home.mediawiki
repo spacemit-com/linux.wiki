@@ -67,7 +67,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | SDHCI(eMMC) || 02/13,2025 || '''Merged''' || [https://lore.kernel.org/spacemit/20250509-20-k1-sdhci-v3-0-526c35feaa20@gentoo.org/ v3, 05/09,2025] || N/A || dlan ||
 |-
-| SDHCI(SD/SDIO) || m/d || N/A || x || N/A || dlan ||
+| SDHCI(SD/SDIO) || m/d || WIP || x || N/A || Zixian ||
 |-
 | GMAC(eth) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250826-net-k1-emac-v7-0-5bc158d086ae@iscas.ac.cn v7, 08/26,2025] || N/A || dram ||
 |-
@@ -83,7 +83,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 !colspan="7" | Phase three
 |-
-| Audio || m/d || WIP || x || N/A || Troy ||
+| Audio || 08/28,2025 || Review || [https://lore.kernel.org/all/20250828-k1-i2s-v2-0-09e7b40f002c@linux.spacemit.com/ v2, 08/28,2025] || N/A || Troy ||
 |-
 | Display || m/d || N/A || x || N/A || - ||
 |-
