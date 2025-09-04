@@ -51,7 +51,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | Timer || m/d || N/A || x || N/A || - ||
 |-
-| UART || m/d || WIP || x || N/A || Alex ||
+| UART || 04/11,2025 || '''Merged''' || [https://lore.kernel.org/all/20250411203828.1491595-2-elder@riscstar.com/ v4, 04/11,2025] || [https://github.com/torvalds/linux/commit/2c0594f9f0629a8b4d46e7e1bd069a0bafc2e350 v6.14] || Alex ||
 |-
 | SPI || m/d || WIP || x || N/A || Alex ||
 |-
