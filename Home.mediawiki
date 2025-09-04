@@ -59,7 +59,7 @@ The branch starting with 'k1/' prefix are used for testing only, it's not a stab
 |-
 | RTC || m/d || N/A || x || N/A || - ||
 |-
-| DMA || 06/11,2025 || Review || [https://lore.kernel.org/all/20250815-working_dma_0701_v2-v4-0-62145ab6ea30@riscstar.com v4, 08/15,2025] || N/A || Guodong ||
+| DMA || 06/11,2025 || '''Merged''' || [https://lore.kernel.org/all/20250822-working_dma_0701_v2-v5-0-f5c0eda734cc@riscstar.com v5, 08/22,2025] || [https://github.com/torvalds/linux/commit/5cfe585d8624f7482505183dd0e4c534b061e822 v6.18] || Guodong ||
 |-
 !colspan="7" | Phase two
 |-
