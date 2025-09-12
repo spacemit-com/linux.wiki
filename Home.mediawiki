@@ -12,7 +12,7 @@ Join spacemit@lists.linux.dev mailing list for discussion
 
 == Branch Management ==
 
-The two branches below will accept patches which sent to SoC tree,
+The two branches below will accept patches which sent to Linux kernel git tree,
 and eventually included into Linus' kernel git tree.
 
 * fixes    :
