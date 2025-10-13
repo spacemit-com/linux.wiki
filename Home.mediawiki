@@ -78,7 +78,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | SDHCI(SD/SDIO) || m/d || WIP || x || N/A || Zixian ||
 |-
-| GMAC(eth) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250826-net-k1-emac-v7-0-5bc158d086ae@iscas.ac.cn v7, 08/26,2025] || N/A || dram ||
+| GMAC(eth) || 06/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20250914-net-k1-emac-v12-0-65b31b398f44@iscas.ac.cn v12, 09/14,2025] || v6.18 || dram ||
 |-
 | USB2.0 || m/d || WIP || x || N/A || ze ||
 |-
