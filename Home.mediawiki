@@ -72,7 +72,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 !colspan="7" | Phase two
 |-
-| PMIC(p1) || 06/13,2025 || Review || [https://lore.kernel.org/all/20250825172057.163883-1-elder@riscstar.com v13, 08/25,2025] || N/A || Alex ||
+| PMIC(p1) || 06/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20250825172057.163883-1-elder@riscstar.com v13, 08/25,2025] || v6.18 || Alex ||
 |-
 | SDHCI(eMMC) || 02/13,2025 || '''Merged''' || [https://lore.kernel.org/spacemit/20250509-20-k1-sdhci-v3-0-526c35feaa20@gentoo.org/ v3, 05/09,2025] || N/A || dlan ||
 |-
