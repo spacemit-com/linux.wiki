@@ -62,7 +62,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | UART || 04/11,2025 || '''Merged''' || [https://lore.kernel.org/all/20250411203828.1491595-2-elder@riscstar.com/ v4, 04/11,2025] || [https://github.com/torvalds/linux/commit/2c0594f9f0629a8b4d46e7e1bd069a0bafc2e350 v6.14] || Alex ||
 |-
-| SPI || m/d || WIP || x || N/A || Alex ||
+| SPI || [https://lore.kernel.org/lkml/20250917220724.288127-1-elder@riscstar.com/ 09/17,2025] || WIP || [https://lore.kernel.org/all/20251013123309.2252042-1-elder@riscstar.com v5, 10/13,2025] || N/A || Alex ||
 |-
 | QSPI || m/d || WIP || x || N/A || Alex ||
 |-
