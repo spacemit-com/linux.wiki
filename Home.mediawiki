@@ -64,7 +64,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | SPI || [https://lore.kernel.org/lkml/20250917220724.288127-1-elder@riscstar.com/ 09/17,2025] || Review || [https://lore.kernel.org/all/20251013123309.2252042-1-elder@riscstar.com v5, 10/13,2025] || N/A || Alex ||
 |-
-| QSPI || m/d || WIP || x || N/A || Alex ||
+| QSPI || 10/20,2025 || '''Merged''' || [https://lore.kernel.org/all/20251027133008.360237-1-elder@riscstar.com/ v4, 10/27,2025] || v6.19 || Alex ||
 |-
 | RTC || m/d || N/A || x || N/A || - ||
 |-
