@@ -92,7 +92,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 !colspan="7" | Phase three
 |-
-| Audio || 08/28,2025 || Review || [https://lore.kernel.org/all/20251017-k1-i2s-v5-0-401ae3775fcd@linux.spacemit.com/ v5, 10/17,2025] || N/A || Troy ||
+| Audio || 08/28,2025 || '''Merged''' || [https://lore.kernel.org/all/20251017-k1-i2s-v5-0-401ae3775fcd@linux.spacemit.com/ v5, 10/17,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/sound/soc/spacemit?id=fce217449075d59b29052b8cdac567f0f3e22641 v6.19] || Troy ||
 |-
 | Display || m/d || WIP || x || N/A || - ||
 |-
