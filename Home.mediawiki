@@ -64,7 +64,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | SPI || [https://lore.kernel.org/lkml/20250917220724.288127-1-elder@riscstar.com/ 09/17,2025] || Review || [https://lore.kernel.org/all/20251013123309.2252042-1-elder@riscstar.com v5, 10/13,2025] || N/A || Alex ||
 |-
-| QSPI || 10/20,2025 || '''Merged''' || [https://lore.kernel.org/all/20251027133008.360237-1-elder@riscstar.com/ v4, 10/27,2025] || v6.19 || Alex ||
+| QSPI || 10/20,2025 || '''Merged''' || [https://lore.kernel.org/all/20251027133008.360237-1-elder@riscstar.com/ v4, 10/27,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/spi/spi-fsl-qspi.c?id=abc9a349b87ac0fd3ba8787ca00971b59c2e1257 v6.19] || Alex ||
 |-
 | RTC || m/d || N/A || x || N/A || - ||
 |-
@@ -84,7 +84,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | USB3.0 || 04/07,2025 || Review || [https://lore.kernel.org/all/20250407-b4-k1-usb3-v3-2-v1-0-bf0bcc41c9ba@whut.edu.cn/ v1, 04/07,2025] || N/A || Ze ||
 |-
-| PCIe || [https://lore.kernel.org/all/20250813184701.2444372-1-elder@riscstar.com 08/13,2025] || Review || [https://lore.kernel.org/all/20251013153526.2276556-1-elder@riscstar.com v2, 10/13,2025] || N/A || Alex ||
+| PCIe || [https://lore.kernel.org/all/20250813184701.2444372-1-elder@riscstar.com 08/13,2025] || '''Merged''' || [https://lore.kernel.org/all/20251013153526.2276556-1-elder@riscstar.com v2, 10/13,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/pci/controller/dwc/pcie-spacemit-k1.c?id=ff64e078e45faee50cc6ca7900a3520e8ff1c79e v6.19] || Alex ||
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
