@@ -62,29 +62,29 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | UART || 04/11,2025 || '''Merged''' || [https://lore.kernel.org/all/20250411203828.1491595-2-elder@riscstar.com/ v4, 04/11,2025] || [https://github.com/torvalds/linux/commit/2c0594f9f0629a8b4d46e7e1bd069a0bafc2e350 v6.14] || Alex ||
 |-
-| SPI || [https://lore.kernel.org/lkml/20250917220724.288127-1-elder@riscstar.com/ 09/17,2025] || Review || [https://lore.kernel.org/all/20251013123309.2252042-1-elder@riscstar.com v5, 10/13,2025] || N/A || Alex ||
+| SPI || 09/17,2025 || Review || [https://lore.kernel.org/all/20251013123309.2252042-1-elder@riscstar.com v5, 10/13,2025] || N/A || Alex ||
 |-
 | QSPI || 10/20,2025 || '''Merged''' || [https://lore.kernel.org/all/20251027133008.360237-1-elder@riscstar.com/ v4, 10/27,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/spi/spi-fsl-qspi.c?id=abc9a349b87ac0fd3ba8787ca00971b59c2e1257 v6.19] || Alex ||
 |-
-| RTC || m/d || N/A || x || N/A || - ||
+| RTC(p1) || 08/25,2025 || '''Merged''' || [https://lore.kernel.org/all/20250825172057.163883-5-elder@riscstar.com/ 08/25,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/rtc/rtc-spacemit-p1.c?h=linux-6.18.y&id=a6de182daa2b1a627d88a594526a0db4ac1e396e v6.18] || Alex ||
 |-
 | DMA || 06/11,2025 || '''Merged''' || [https://lore.kernel.org/all/20250822-working_dma_0701_v2-v5-0-f5c0eda734cc@riscstar.com v5, 08/22,2025] || [https://github.com/torvalds/linux/commit/5cfe585d8624f7482505183dd0e4c534b061e822 v6.18] || Guodong ||
 |-
 !colspan="7" | Phase two
 |-
-| PMIC(p1) || 06/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20250825172057.163883-1-elder@riscstar.com v13, 08/25,2025] || v6.18 || Alex ||
+| PMIC(p1) || 06/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20250825172057.163883-1-elder@riscstar.com v13, 08/25,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/regulator/spacemit-p1.c?h=linux-6.18.y&id=8b84d712ad849172f6bbcad57534b284d942b0b5 v6.18] || Alex ||
 |-
-| SDHCI(eMMC) || 02/13,2025 || '''Merged''' || [https://lore.kernel.org/spacemit/20250509-20-k1-sdhci-v3-0-526c35feaa20@gentoo.org/ v3, 05/09,2025] || N/A || dlan ||
+| SDHCI(eMMC) || 02/13,2025 || '''Merged''' || [https://lore.kernel.org/spacemit/20250509-20-k1-sdhci-v3-0-526c35feaa20@gentoo.org/ v3, 05/09,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/mmc/host/sdhci-of-k1.c?h=linux-6.18.y&id=e5502d15b0f363db106540d5ae4946e04282059c v6.16] || dlan ||
 |-
 | SDHCI(SD/SDIO) || m/d || WIP || x || N/A || Zixian ||
 |-
-| GMAC(eth) || 06/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20250914-net-k1-emac-v12-0-65b31b398f44@iscas.ac.cn v12, 09/14,2025] || v6.18 || dram ||
+| GMAC(eth) || 06/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20250914-net-k1-emac-v12-0-65b31b398f44@iscas.ac.cn v12, 09/14,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/net/ethernet/spacemit?h=linux-6.18.y&id=bfec6d7f2001c7470c3cd261ae65a3ba8737f226 v6.18] || dram ||
 |-
 | USB2.0 || m/d || WIP || x || N/A || ze ||
 |-
-| USB3.0 || 04/07,2025 || Review || [https://lore.kernel.org/all/20250407-b4-k1-usb3-v3-2-v1-0-bf0bcc41c9ba@whut.edu.cn/ v1, 04/07,2025] || N/A || Ze ||
+| USB3.0 || 04/07,2025 || '''Merged''' || [https://lore.kernel.org/all/20250407-b4-k1-usb3-v3-2-v1-0-bf0bcc41c9ba@whut.edu.cn/ v1, 04/07,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/usb/dwc3/dwc3-generic-plat.c?h=linux-6.18.y&id=e0b6dc00c701e600e655417aab1e100b73de821a v6.18] || Ze ||
 |-
-| PCIe || [https://lore.kernel.org/all/20250813184701.2444372-1-elder@riscstar.com 08/13,2025] || '''Merged''' || [https://lore.kernel.org/all/20251013153526.2276556-1-elder@riscstar.com v2, 10/13,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/pci/controller/dwc/pcie-spacemit-k1.c?id=ff64e078e45faee50cc6ca7900a3520e8ff1c79e v6.19] || Alex ||
+| PCIe || 08/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20251013153526.2276556-1-elder@riscstar.com v2, 10/13,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/pci/controller/dwc/pcie-spacemit-k1.c?id=ff64e078e45faee50cc6ca7900a3520e8ff1c79e v6.19] || Alex ||
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
