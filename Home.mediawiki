@@ -33,6 +33,8 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 
 == Upstream Status ==
 
+=== K1 SoC ===
+
 {| class="wikitable" style="margin:auto" 
 !colspan="7" | Spacemit K1 SoC
 |-
@@ -101,6 +103,73 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 | VPU || m/d || N/A || x || N/A || - ||
 |}
 
+=== K3 SoC ===
+
+{| class="wikitable" style="margin:auto" 
+!colspan="7" | Spacemit K3 SoC
+|-
+! Component !! Submitted !! Status !! Link !! Accept !! Owner !! Comments
+|-
+!colspan="7" | Phase one
+|-
+| Basic DT || 12/16,2025 || '''Merged''' || [https://lore.kernel.org/all/20260115-k3-basic-dt-v5-0-6990ac9f4308@riscstar.com v5, 01/15,2026] || [https://github.com/torvalds/linux/commit/56f37e391a626f964615ee5939710eff212b621f v7.0] || guodong ||
+|-
+| Pinctrl || 12/20,2025 || '''Merged''' || [https://lore.kernel.org/all/20260102-02-k3-pinctrl-v3-0-30aa104e2847@gentoo.org v3, 01/02,2026] || [https://github.com/torvalds/linux/commit/7412311c4655497b6ab6dd7b802f9390f0f57dc7 v7.0] || dlan ||
+|-
+| GPIO || 12/29,2025 || '''Merged'''  || [https://lore.kernel.org/spacemit/20260106-02-k3-gpio-v3-0-4800c214810b@gentoo.org v3, 01/06,2026] || [https://github.com/torvalds/linux/commit/da64eb51595bc6073b2fb69c2a3859bba93ed75a v7.0] || dlan ||
+|-
+| Clock || 12/11,2025 || '''Merged'''  || [https://lore.kernel.org/all/20260108-k3-clk-v5-0-42a11b74ad58@gentoo.org/ v5, 01/08,2026] || [https://github.com/torvalds/linux/commit/e371a77255b837f5d64c9d2520f87e41ea5350b9 v7.0] || dlan ||
+|-
+| Reset || 12/29,2025 || '''Merged''' || [https://lore.kernel.org/all/20260120-k3-reset-v3-0-effe87f4bdbe@riscstar.com v3, 01/20,2026] || [https://github.com/torvalds/linux/commit/938ce3b16582657e67f3bd8a7efa59089c467c90 v7.0] || guodong ||
+|-
+| Power Domain || m/d || N/A || x || N/A || - ||
+|-
+| I2C || m/d || N/A || x || N/A || - ||
+|-
+| PWM || m/d || N/A || x || N/A || - ||
+|-
+| Timer || m/d || N/A || x || N/A || - ||
+|-
+| UART || 12/16,2025 || '''Merged''' || [https://lore.kernel.org/all/20251222-k3-basic-dt-v2-5-3af3f3cd0f8a@riscstar.com/ v2, 12/22,2025] || [https://github.com/torvalds/linux/commit/b5024e804ee06330486caf3087e1b0d91e3797a5 v7.0] || guodong ||
+|-
+| SPI || m/d || N/A || x || N/A || - ||
+|-
+| QSPI || m/d || N/A || x || N/A || - ||
+|-
+| RTC(p1) || m/d || N/A || x || N/A || - ||
+|-
+| DMA || m/d || N/A || x || N/A || - ||
+|-
+!colspan="7" | Phase two
+|-
+| PMIC(p1) || m/d || N/A || x || N/A || - ||
+|-
+| SDHCI(eMMC) || 01/21,2026 || '''Merged''' || [https://lore.kernel.org/all/20260122-07-k3-mmc-v2-0-3c3ffef25e94@kernel.org/ v2, 01/22,2026] || v7.1 ? || dlan ||
+|-
+| SDHCI(SD/SDIO) || m/d || WIP || x || N/A || - ||
+|-
+| GMAC(eth) || 01/20,2026 || Review || [https://lore.kernel.org/all/20260130022705.1059214-1-inochiama@gmail.com v4, 01/30,2026] || N/A || inochi ||
+|-
+| USB2.0 || m/d || WIP || x || N/A || - ||
+|-
+| USB3.0 || m/d || N/A || x || N/A || - ||
+|-
+| PCIe || m/d || N/A || x || N/A || - ||
+|-
+| Cpufreq || m/d || N/A || x || N/A || - ||
+|-
+| IR || m/d || N/A || x || N/A || - ||
+|-
+!colspan="7" | Phase three
+|-
+| Audio || m/d || WIP || x || N/A || - ||
+|-
+| Display || m/d || WIP || x || N/A || - ||
+|-
+| GPU || m/d || N/A || x || N/A || - ||
+|-
+| VPU || m/d || N/A || x || N/A || - ||
+|}
 
 == Boards ==
 
