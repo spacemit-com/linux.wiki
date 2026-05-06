@@ -64,7 +64,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | UART || 04/11,2025 || '''Merged''' || [https://lore.kernel.org/all/20250411203828.1491595-2-elder@riscstar.com/ v4, 04/11,2025] || [https://github.com/torvalds/linux/commit/2c0594f9f0629a8b4d46e7e1bd069a0bafc2e350 v6.14] || Alex ||
 |-
-| SPI || 09/17,2025 || Review || [https://lore.kernel.org/all/20251013123309.2252042-1-elder@riscstar.com v5, 10/13,2025] || N/A || Alex ||
+| SPI || 09/17,2025 || '''Merged'''|| [https://lore.kernel.org/all/20260502-spi-spacemit-k1-v10-0-f412e1ae8a34@riscstar.com/ v10, 05/02,2026] || [https://lore.kernel.org/all/177790086504.458539.6865488467267899231.b4-ty@b4/ v7.2] || Alex ||
 |-
 | QSPI || 10/20,2025 || '''Merged''' || [https://lore.kernel.org/all/20251027133008.360237-1-elder@riscstar.com/ v4, 10/27,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/spi/spi-fsl-qspi.c?id=abc9a349b87ac0fd3ba8787ca00971b59c2e1257 v6.19] || Alex ||
 |-
