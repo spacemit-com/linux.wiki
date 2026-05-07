@@ -124,9 +124,9 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
-| I2C || m/d || N/A || x || N/A || - ||
+| I2C || 03/25,2026 || '''Merged''' || [https://lore.kernel.org/all/20260327-02-k3-i2c-v2-1-2119c0918868@kernel.org/ v2, 03/27,2026] || N/A || dlan ||
 |-
-| PWM || m/d || N/A || x || N/A || - ||
+| PWM || 05/09,2026 || Review || [https://lore.kernel.org/all/20260428-03-k3-pwm-drv-v2-0-a532bbe45556@kernel.org/ v2, 04/28,2026] || N/A || dlan ||
 |-
 | Timer || m/d || N/A || x || N/A || - ||
 |-
@@ -138,11 +138,11 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | RTC(p1) || m/d || N/A || x || N/A || - ||
 |-
-| DMA || m/d || N/A || x || N/A || - ||
+| DMA || 03/17,2026 || Review || [https://lore.kernel.org/all/20260424-k3-pdma-v3-0-efdf2e414a08@linux.spacemit.com/ v3, 04/24,2026] || N/A || Troy Mitchell ||
 |-
 !colspan="7" | Phase two
 |-
-| PMIC(p1) || 01/22,2026 || Merged || [https://lore.kernel.org/all/20260206-spacemit-p1-v4-0-8f695d93811e@riscstar.com/ v4, 02/06,2026] || N/A || guodong || bug fix
+| PMIC(p1) || 01/22,2026 || '''Merged''' || [https://lore.kernel.org/all/20260206-spacemit-p1-v4-0-8f695d93811e@riscstar.com/ v4, 02/06,2026] || N/A || guodong || bug fix
 |-
 | SDHCI(eMMC) || 01/21,2026 || '''Merged''' || [https://lore.kernel.org/all/20260122-07-k3-mmc-v2-0-3c3ffef25e94@kernel.org/ v2, 01/22,2026] || v7.1 ? || dlan ||
 |-
@@ -150,11 +150,13 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | GMAC(eth) || 01/20,2026 || Review || [https://lore.kernel.org/all/20260130022705.1059214-1-inochiama@gmail.com v4, 01/30,2026] || N/A || inochi ||
 |-
-| USB2.0 || m/d || WIP || x || N/A || - ||
+| USB2.0 || 02/12,2026 || Review || [https://lore.kernel.org/all/20260305-11-k3-usb2-phy-v4-0-15554fb933bc@kernel.org/ v4, 03/05,2026] || N/A || dlan ||
 |-
 | USB3.0 || m/d || N/A || x || N/A || - ||
 |-
-| PCIe || m/d || N/A || x || N/A || - ||
+| PCIe || 05/02,2026 || Review || [https://lore.kernel.org/all/20260502101319.2364052-1-inochiama@gmail.com/ v1, 05/02,2026] || N/A || Inochi Amaoto ||
+|-
+| PCIe-Phy || 04/30,2026 || Review || [https://lore.kernel.org/all/20260430022843.1090138-1-inochiama@gmail.com/ v1, 04/30,2026] || N/A || Inochi Amaoto ||
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
@@ -162,7 +164,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 !colspan="7" | Phase three
 |-
-| Audio || m/d || WIP || x || N/A || - ||
+| Audio || 04/29,2026 || Review || [https://lore.kernel.org/all/20260429-k3-i2s-v1-0-2fe99db11ecb@linux.spacemit.com/ v1, 04/29,2026] || N/A || Troy Mitchell ||
 |-
 | Display || m/d || WIP || x || N/A || - ||
 |-
