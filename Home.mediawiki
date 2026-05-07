@@ -99,8 +99,6 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 | Display || m/d || WIP || x || N/A || - ||
 |-
 | GPU || m/d || N/A || x || N/A || - ||
-|-
-| VPU || m/d || N/A || x || N/A || - ||
 |}
 
 === K3 SoC ===
@@ -169,8 +167,6 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 | Display || m/d || WIP || x || N/A || - ||
 |-
 | GPU || m/d || N/A || x || N/A || - ||
-|-
-| VPU || m/d || N/A || x || N/A || - ||
 |}
 
 == Boards ==
