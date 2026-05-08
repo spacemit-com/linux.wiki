@@ -160,6 +160,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
 | IR || m/d || N/A || x || N/A || - ||
+|-
 | UFS storage || m/d || WIP || x || N/A || dlan ||
 |-
 !colspan="7" | Phase three
