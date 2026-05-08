@@ -123,7 +123,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | Power Domain || m/d || N/A || x || N/A || - ||
 |-
-| I2C || 03/25,2026 || '''Merged''' || [https://lore.kernel.org/all/20260327-02-k3-i2c-v2-1-2119c0918868@kernel.org/ v2, 03/27,2026] || N/A || dlan ||
+| I2C || 03/25,2026 || '''Merged''' || [https://lore.kernel.org/all/20260327-02-k3-i2c-v2-1-2119c0918868@kernel.org/ v2, 03/27,2026] || [https://github.com/torvalds/linux/commit/4f1e5c967231fefcd04290396724d519961ecffb v7.1] || dlan ||
 |-
 | PWM || 05/09,2026 || Review || [https://lore.kernel.org/all/20260428-03-k3-pwm-drv-v2-0-a532bbe45556@kernel.org/ v2, 04/28,2026] || N/A || dlan ||
 |-
