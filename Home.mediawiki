@@ -137,7 +137,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | RTC(p1) || m/d || N/A || x || N/A || - ||
 |-
-| DMA || 03/17,2026 || Merged || [https://lore.kernel.org/all/20260518-k3-pdma-v6-0-67fdf319a8f8@linux.spacemit.com/ v6, 05/18,2026] || v7.2 || Troy Mitchell ||
+| DMA || 03/17,2026 || '''Merged''' || [https://lore.kernel.org/all/20260518-k3-pdma-v6-0-67fdf319a8f8@linux.spacemit.com/ v6, 05/18,2026] || v7.2 || Troy Mitchell ||
 |-
 !colspan="7" | Phase two
 |-
