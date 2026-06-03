@@ -133,7 +133,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | SPI || m/d || N/A || x || N/A || - ||
 |-
-| QSPI || m/d || N/A || x || N/A || - ||
+| QSPI || 05/19,2026 || '''Merged''' || [https://lore.kernel.org/all/177939697296.58022.13134350906146797210.b4-ty@b4/ v2, 05/21,2026] || v7.2 || He Zhengyu ||
 |-
 | RTC(p1) || m/d || N/A || x || N/A || - ||
 |-
@@ -165,7 +165,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 !colspan="7" | Phase three
 |-
-| Audio || 04/29,2026 || Review || [https://lore.kernel.org/all/20260429-k3-i2s-v1-0-2fe99db11ecb@linux.spacemit.com/ v1, 04/29,2026] || N/A || Troy Mitchell ||
+| Audio || 04/29,2026 || '''Merged''' || [https://lore.kernel.org/all/20260522-k3-i2s-v3-0-08e3eb811d93@linux.spacemit.com/ v1, 05/22,2026] || v7.2 || Troy Mitchell ||
 |-
 | Display || m/d || WIP || x || N/A || - ||
 |-
