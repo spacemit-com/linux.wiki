@@ -90,8 +90,6 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
-| IR || m/d || N/A || x || N/A || - ||
-|-
 !colspan="7" | Phase three
 |-
 | Audio || 08/28,2025 || '''Merged''' || [https://lore.kernel.org/all/20251017-k1-i2s-v5-0-401ae3775fcd@linux.spacemit.com/ v5, 10/17,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/sound/soc/spacemit?id=fce217449075d59b29052b8cdac567f0f3e22641 v6.19] || Troy ||
@@ -158,8 +156,6 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 | PCIe-Phy || 04/30,2026 || Review || [https://lore.kernel.org/all/20260430022843.1090138-1-inochiama@gmail.com/ v1, 04/30,2026] || N/A || inochi ||
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
-|-
-| IR || m/d || N/A || x || N/A || - ||
 |-
 | UFS storage || m/d || WIP || x || N/A || dlan ||
 |-
