@@ -82,7 +82,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | GMAC(eth) || 06/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20250914-net-k1-emac-v12-0-65b31b398f44@iscas.ac.cn v12, 09/14,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/net/ethernet/spacemit?h=linux-6.18.y&id=bfec6d7f2001c7470c3cd261ae65a3ba8737f226 v6.18] || dram ||
 |-
-| USB2.0 || m/d || WIP || x || N/A || ze ||
+| USB2.0 || m/d || N/A || x || N/A || - ||
 |-
 | USB3.0 || 04/07,2025 || '''Merged''' || [https://lore.kernel.org/all/20250407-b4-k1-usb3-v3-2-v1-0-bf0bcc41c9ba@whut.edu.cn/ v1, 04/07,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/usb/dwc3/dwc3-generic-plat.c?h=linux-6.18.y&id=e0b6dc00c701e600e655417aab1e100b73de821a v6.18] || Ze ||
 |-
