@@ -88,13 +88,13 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | PCIe || 08/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20251013153526.2276556-1-elder@riscstar.com v2, 10/13,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/pci/controller/dwc/pcie-spacemit-k1.c?id=ff64e078e45faee50cc6ca7900a3520e8ff1c79e v6.19] || Alex ||
 |-
-| Cpufreq || m/d || N/A || x || N/A || - ||
+| Cpufreq || 03/08,2026 || Review || [https://lore.kernel.org/spacemit/20260612-shadow-deps-v3-0-2f3ba88611ff@mailbox.org/ v3, 06/12,2026] || N/A || Wu Shuwei ||
 |-
 !colspan="7" | Phase three
 |-
 | Audio || 08/28,2025 || '''Merged''' || [https://lore.kernel.org/all/20251017-k1-i2s-v5-0-401ae3775fcd@linux.spacemit.com/ v5, 10/17,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/sound/soc/spacemit?id=fce217449075d59b29052b8cdac567f0f3e22641 v6.19] || Troy ||
 |-
-| Display || m/d || WIP || x || N/A || - ||
+| Display || m/d || N/A || x || N/A || - ||
 |-
 | GPU || m/d || N/A || x || N/A || - ||
 |}
@@ -129,7 +129,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | UART || 12/16,2025 || '''Merged''' || [https://lore.kernel.org/all/20251222-k3-basic-dt-v2-5-3af3f3cd0f8a@riscstar.com/ v2, 12/22,2025] || [https://github.com/torvalds/linux/commit/b5024e804ee06330486caf3087e1b0d91e3797a5 v7.0] || guodong ||
 |-
-| SPI || m/d || N/A || x || N/A || - ||
+| SPI || m/d || WIP || x || N/A || Guoguo ||
 |-
 | QSPI || 05/19,2026 || '''Merged''' || [https://lore.kernel.org/all/177939697296.58022.13134350906146797210.b4-ty@b4/ v2, 05/21,2026] || v7.2 || He Zhengyu ||
 |-
@@ -163,7 +163,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | Audio || 04/29,2026 || '''Merged''' || [https://lore.kernel.org/all/20260522-k3-i2s-v3-0-08e3eb811d93@linux.spacemit.com/ v1, 05/22,2026] || v7.2 || Troy Mitchell ||
 |-
-| Display || m/d || WIP || x || N/A || - ||
+| Display || m/d || WIP || x || N/A || Cody Kang ||
 |-
 | GPU || m/d || N/A || x || N/A || - ||
 |}
