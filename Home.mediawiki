@@ -99,6 +99,10 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 | Display || m/d || N/A || x || N/A || - ||
 |-
 | GPU || m/d || N/A || x || N/A || - ||
+|-
+| VPU || m/d || N/A || x || N/A || - ||
+|-
+| G2D || m/d || N/A || x || N/A || - ||
 |}
 
 
@@ -153,13 +157,13 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | USB3.0 || m/d || WIP || x || N/A || inochi ||
 |-
-| PCIe || 05/02,2026 || Review || [https://lore.kernel.org/all/20260502101319.2364052-1-inochiama@gmail.com/ v1, 05/02,2026] || N/A || inochi ||
+| PCIe || 05/02,2026 || Review || [https://lore.kernel.org/spacemit/20260703020003.485436-1-inochiama@gmail.com/ v3, 07/03,2026] || N/A || inochi ||
 |-
-| PCIe-Phy || 04/30,2026 || Review || [https://lore.kernel.org/all/20260430022843.1090138-1-inochiama@gmail.com/ v1, 04/30,2026] || N/A || inochi ||
+| PCIe-Phy || 04/30,2026 || Review || [https://lore.kernel.org/spacemit/20260703021024.495433-1-inochiama@gmail.com/ v3, 07/03,2026] || N/A || inochi ||
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
-| UFS storage || m/d || WIP || x || N/A || dlan ||
+| UFS storage || 07/02,2026 || Review || [https://lore.kernel.org/spacemit/20260702-08-k3-ufs-support-v1-0-1a64a3ab128f@kernel.org/ v1, 07/02,2026] || N/A || dlan ||
 |-
 !colspan="7" | Phase three
 |-
@@ -168,6 +172,10 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 | Display || m/d || WIP || x || N/A || Cody Kang ||
 |-
 | GPU || m/d || N/A || x || N/A || - ||
+|-
+| VPU || m/d || N/A || x || N/A || - ||
+|-
+| G2D || m/d || N/A || x || N/A || - ||
 |}
 
 
