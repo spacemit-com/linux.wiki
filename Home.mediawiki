@@ -105,6 +105,8 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 | ISP || m/d || N/A || x || N/A || - ||
 |-
 | G2D || m/d || N/A || x || N/A || - ||
+|-
+| Crypto || m/d || N/A || x || N/A || - ||
 |}
 
 
