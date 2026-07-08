@@ -90,7 +90,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | Thermal || 11/27,2025 || '''Merged''' || [https://lore.kernel.org/spacemit/20260427-k1-thermal-v5-0-df39187480ed@mailbox.org/ v5, 04/27,2026] || v7.2 || Wu Shuwei ||
 |-
-| Cpufreq || 03/08,2026 || Review || [https://lore.kernel.org/spacemit/20260612-shadow-deps-v3-0-2f3ba88611ff@mailbox.org/ v3, 06/12,2026] || N/A || Wu Shuwei ||
+| Cpufreq || 03/08,2026 || Review || [https://lore.kernel.org/spacemit/20260626-shadow-deps-v4-0-bba9831f2f1d@mailbox.org/ v4, 06/26,2026] || N/A || Wu Shuwei ||
 |-
 !colspan="7" | Phase three
 |-
