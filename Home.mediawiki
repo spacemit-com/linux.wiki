@@ -165,6 +165,8 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | PCIe-Phy || 04/30,2026 || Review || [https://lore.kernel.org/spacemit/20260703021024.495433-1-inochiama@gmail.com/ v3, 07/03,2026] || N/A || inochi ||
 |-
+| Thermal || m/d || N/A || x || N/A || - ||
+|-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
 | UFS storage || 07/02,2026 || Review || [https://lore.kernel.org/spacemit/20260702-08-k3-ufs-support-v1-0-1a64a3ab128f@kernel.org/ v1, 07/02,2026] || N/A || dlan ||
