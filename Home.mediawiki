@@ -9,6 +9,7 @@ Join IRC channel at "#spacemit" of Libera.chat
 Join spacemit@lists.linux.dev mailing list for discussion
 * send subscription to spacemit+subscribe@lists.linux.dev if want to participate
 * check archive at https://lore.kernel.org/spacemit/
+The SpacemiT SoC kernel tree is hosted at: https://git.kernel.org/pub/scm/linux/kernel/git/spacemit/linux.git/
 
 == Branch Management ==
 
