@@ -160,9 +160,9 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | USB2.0 || 02/12,2026 || '''Merged''' || [https://lore.kernel.org/all/20260305-11-k3-usb2-phy-v4-0-15554fb933bc@kernel.org/ v4, 03/05,2026] || v7.2 || dlan ||
 |-
-| USB3.0 || m/d || WIP || x || N/A || inochi ||
+| USB3.0/PCIe DTS || 07/09,2026 || Review || [https://lore.kernel.org/spacemit/20260709040415.977784-1-inochiama@gmail.com v1, 07/09,2026] || N/A || inochi ||
 |-
-| PCIe || 05/02,2026 || Review || [https://lore.kernel.org/spacemit/20260703020003.485436-1-inochiama@gmail.com/ v3, 07/03,2026] || N/A || inochi ||
+| PCIe || 05/02,2026 || Review || [https://lore.kernel.org/spacemit/20260709040027.958400-1-inochiama@gmail.com/ v4, 07/09,2026] || N/A || inochi ||
 |-
 | PCIe-Phy || 04/30,2026 || Review || [https://lore.kernel.org/spacemit/20260703021024.495433-1-inochiama@gmail.com/ v3, 07/03,2026] || N/A || inochi ||
 |-
