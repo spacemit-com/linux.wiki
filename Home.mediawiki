@@ -140,7 +140,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | UART || 12/16,2025 || '''Merged''' || [https://lore.kernel.org/all/20251222-k3-basic-dt-v2-5-3af3f3cd0f8a@riscstar.com/ v2, 12/22,2025] || [https://github.com/torvalds/linux/commit/b5024e804ee06330486caf3087e1b0d91e3797a5 v7.0] || guodong ||
 |-
-| SPI || m/d || WIP || x || N/A || Guoguo ||
+| SPI || 07/17,2026 || Review || [https://lore.kernel.org/spacemit/20260717-k3-com260-spi-v7-2-rc2-b4-preview-20260716-v1-0-969a1b0f783f@gmail.com/T/#m801bad61ad832524f5bc05946852381a641a57a1 v1, 07/17,2026] || N/A || Zhenyu He ||
 |-
 | QSPI || 05/19,2026 || '''Merged''' || [https://lore.kernel.org/all/177939697296.58022.13134350906146797210.b4-ty@b4/ v2, 05/21,2026] || v7.2 || He Zhengyu ||
 |-
