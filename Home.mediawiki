@@ -176,9 +176,9 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | Audio || 04/29,2026 || '''Merged''' || [https://lore.kernel.org/all/20260522-k3-i2s-v3-0-08e3eb811d93@linux.spacemit.com/ v1, 05/22,2026] || v7.2 || Troy Mitchell ||
 |-
-| Display || m/d || WIP || x || N/A || Cody Kang ||
+| Display || 07/24,2026 || Review || [https://lore.kernel.org/spacemit/20260724-k3-display-v1-0-f22a10a52867@gmail.com/ v1, 07/24,2026] || N/A || Cody Kang ||
 |-
-| GPU || m/d || WIP || x || N/A || Baihui Liang ||
+| GPU || 07/26,2026 || Review || [https://lore.kernel.org/spacemit/20260728010513.1627950-1-liangbaihui@linux.spacemit.com/ v3, 07/28,2026] || N/A || Baihui Liang ||
 |-
 | VPU || m/d || N/A || x || N/A || - ||
 |-
