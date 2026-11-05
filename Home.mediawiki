@@ -61,7 +61,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | PWM || 04/11,2025  || '''Merged''' || [https://lore.kernel.org/all/20250429085048.1310409-1-guodong@riscstar.com/ v2, 04/29,2025] || [https://github.com/torvalds/linux/commit/27b5dfe4b4eaf490df6fa9d5d0bf95cd51abf563 v6.17] || guodong ||
 |-
-| Timer || m/d || N/A || x || N/A || - ||
+| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261103-spacemit-soc-timer-v1-0-36722421db6e@linux.spacemit.com/] || N/A || Troy ||
 |-
 | UART || 04/11,2025 || '''Merged''' || [https://lore.kernel.org/all/20250411203828.1491595-2-elder@riscstar.com/ v4, 04/11,2025] || [https://github.com/torvalds/linux/commit/2c0594f9f0629a8b4d46e7e1bd069a0bafc2e350 v6.14] || Alex ||
 |-
@@ -136,7 +136,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | PWM || 05/09,2026 || '''Merged''' || [https://lore.kernel.org/all/20260428-03-k3-pwm-drv-v2-0-a532bbe45556@kernel.org/ v2, 04/28,2026] || v7.2 || dlan ||
 |-
-| Timer || m/d || N/A || x || N/A || - ||
+| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261103-spacemit-soc-timer-v1-0-36722421db6e@linux.spacemit.com/] || N/A || Troy ||
 |-
 | UART || 12/16,2025 || '''Merged''' || [https://lore.kernel.org/all/20251222-k3-basic-dt-v2-5-3af3f3cd0f8a@riscstar.com/ v2, 12/22,2025] || [https://github.com/torvalds/linux/commit/b5024e804ee06330486caf3087e1b0d91e3797a5 v7.0] || guodong ||
 |-
