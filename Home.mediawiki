@@ -130,7 +130,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | Reset || 12/29,2025 || '''Merged''' || [https://lore.kernel.org/all/20260120-k3-reset-v3-0-effe87f4bdbe@riscstar.com v3, 01/20,2026] || [https://github.com/torvalds/linux/commit/938ce3b16582657e67f3bd8a7efa59089c467c90 v7.0] || guodong ||
 |-
-| Power Domain || 09/18,2026 || Review || [https://lore.kernel.org/spacemit/20260918-04-k3-pm-support-v1-0-0acd2b36b96f@kernel.org/ v1, 09/18,2026] || N/A || dlan ||
+| Power Domain || 09/18,2026 || Review || [https://lore.kernel.org/spacemit/20261108-04-k3-pm-support-v3-0-b9dc0857039b@kernel.org/ v3, 11/08,2026] || N/A || dlan ||
 |-
 | I2C || 03/25,2026 || '''Merged''' || [https://lore.kernel.org/all/20260327-02-k3-i2c-v2-1-2119c0918868@kernel.org/ v2, 03/27,2026] || [https://github.com/torvalds/linux/commit/4f1e5c967231fefcd04290396724d519961ecffb v7.1] || dlan ||
 |-
