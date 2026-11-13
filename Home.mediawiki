@@ -164,7 +164,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | USB2.0 || 02/12,2026 || '''Merged''' || [https://lore.kernel.org/all/20260305-11-k3-usb2-phy-v4-0-15554fb933bc@kernel.org/ v4, 03/05,2026] || v7.2 || dlan ||
 |-
-| USB3.0/PCIe DTS || 07/09,2026 || Review || [https://lore.kernel.org/spacemit/20260709040415.977784-1-inochiama@gmail.com v1, 07/09,2026] || N/A || inochi ||
+| USB3.0/PCIe DTS || 07/09,2026 || '''Merged''' || [https://lore.kernel.org/spacemit/20260709040415.977784-1-inochiama@gmail.com v1, 07/09,2026] || v7.2 || inochi ||
 |-
 | PCIe || 05/02,2026 || Review || [https://lore.kernel.org/spacemit/20260929083755.458238-1-inochiama@gmail.com/ v7, 09/29,2026] || N/A || inochi ||
 |-
@@ -174,7 +174,7 @@ The branch starting with 'k1/' prefix are used for individual feature or testing
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
-| UFS storage || 07/02,2026 || Review || [https://lore.kernel.org/spacemit/20261002-08-k3-ufs-support-v7-0-bb39007ff9ae@kernel.org/ v7, 02/10,2026] || N/A || dlan ||
+| UFS storage || 07/02,2026 || Review || [https://lore.kernel.org/spacemit/20261002-08-k3-ufs-support-v7-0-bb39007ff9ae@kernel.org/ v7, 10/02,2026] || N/A || dlan ||
 |-
 !colspan="7" | Phase three
 |-
