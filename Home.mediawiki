@@ -23,14 +23,10 @@ and eventually included into Linus' kernel git tree.
 ** For accepting new features, usually it's a branch merged with clock and DT patches
 ** Note: it will be forced pushed regularly!
 
-The branch starting with 'k1/' prefix are used for individual feature or testing only, it's not a stable or permanent branch.
+The branch starting with 'k3/' prefix are used for individual feature or testing only, it's not a stable or permanent branch.
 
-* k1/clk-for-6.y: 
-** Collect the clock patches, will name it according to target merge version
-** The branch will be sent to clock tree for inclusion
-* k1/dt-for-next: Collect the DT patches for next merge window
-** The branch will be sent to SoC tree for inclusion
-* k1/*other-branch*: Experimental features just for testing only
+* k3/hmp-on-7.x: 
+** HMP (heterogeneous multi-processing) support for K3's X100 and A100 cores, based on v7.x: enables X100/A100 HMP under the Linux 7.x scheduler, with related IRQ affinity and hypervisor changes.
 
 == Upstream Status ==
 
