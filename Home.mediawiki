@@ -170,13 +170,13 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
-| UFS storage || 07/02,2026 || Review || [https://lore.kernel.org/spacemit/20261002-08-k3-ufs-support-v7-0-bb39007ff9ae@kernel.org/ v7, 10/02,2026] || N/A || dlan ||
+| UFS storage || 11/16,2026 || Review || [https://lore.kernel.org/spacemit/20261116-08-k3-ufs-support-v8-0-e3b256972dd4@kernel.org/ v8, 11/16,2026] || N/A || dlan ||
 |-
 !colspan="7" | Phase three
 |-
 | Audio || 04/29,2026 || '''Merged''' || [https://lore.kernel.org/all/20260522-k3-i2s-v3-0-08e3eb811d93@linux.spacemit.com/ v1, 05/22,2026] || v7.2 || Troy Mitchell ||
 |-
-| Display || 11/24,2026 || Review || [https://lore.kernel.org/spacemit/20261121-k3-display-v3-0-ec419e8e96b8@gmail.com/ v3, 11/24,2026] || N/A || Cody Kang ||
+| Display || 11/21,2026 || Review || [https://lore.kernel.org/spacemit/20261121-k3-display-v3-0-ec419e8e96b8@gmail.com/ v3, 11/21,2026] || N/A || Cody Kang ||
 |-
 | GPU || 07/26,2026 || Review || [https://lore.kernel.org/spacemit/20260728010513.1627950-1-liangbaihui@linux.spacemit.com/ v3, 07/28,2026] || N/A || Baihui Liang ||
 |-
