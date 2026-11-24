@@ -144,6 +144,8 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | DMA || 03/17,2026 || '''Merged''' || [https://lore.kernel.org/all/20260518-k3-pdma-v6-0-67fdf319a8f8@linux.spacemit.com/ v6, 05/18,2026] || v7.2 || Troy Mitchell ||
 |-
+|| eFuse (NVMEM) || 11/22,2026 || Review || [https://lore.kernel.org/linux-riscv/20261122173810.2409146-3-duge1256@gmail.com/ v3, 11/22,2026] || N/A || Jiayu Du || Provides calibration data for thermal
+|-
 !colspan="7" | Phase two
 |-
 | PMIC(p1) || 01/22,2026 || '''Merged''' || [https://lore.kernel.org/all/20260206-spacemit-p1-v4-0-8f695d93811e@riscstar.com/ v4, 02/06,2026] || [https://github.com/torvalds/linux/commit/fbb4c52ccdcb4a612d2b7f800aa57090eeee16d7 v7.1] || guodong || bug fix
