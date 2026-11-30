@@ -57,7 +57,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | PWM || 04/11,2025  || '''Merged''' || [https://lore.kernel.org/all/20250429085048.1310409-1-guodong@riscstar.com/ v2, 04/29,2025] || [https://github.com/torvalds/linux/commit/27b5dfe4b4eaf490df6fa9d5d0bf95cd51abf563 v6.17] || guodong ||
 |-
-| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261103-spacemit-soc-timer-v1-0-36722421db6e@linux.spacemit.com/ v1, 11/03,2026] || N/A || Troy ||
+| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261125-spacemit-soc-timer-v3-0-e6390f3ae4a6@linux.spacemit.com/ v3, 11/25,2026] || N/A || Troy ||
 |-
 | UART || 04/11,2025 || '''Merged''' || [https://lore.kernel.org/all/20250411203828.1491595-2-elder@riscstar.com/ v4, 04/11,2025] || [https://github.com/torvalds/linux/commit/2c0594f9f0629a8b4d46e7e1bd069a0bafc2e350 v6.14] || Alex ||
 |-
@@ -88,6 +88,8 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 | Thermal || 11/27,2025 || '''Merged''' || [https://lore.kernel.org/spacemit/20260427-k1-thermal-v5-0-df39187480ed@mailbox.org/ v5, 04/27,2026] || v7.2 || Wu Shuwei ||
 |-
 | Cpufreq || 03/08,2026 || '''Merged'''|| [https://lore.kernel.org/spacemit/20260626-shadow-deps-v4-0-bba9831f2f1d@mailbox.org/ v4, 06/26,2026] || v7.2 || Wu Shuwei ||
+|-
+| CAN || 11/29,2026 || Review || [https://lore.kernel.org/all/CH5PR19MB9971562362288E6AE5F4F4B596AC4F2@CH5PR19MB997156.namprd19.prod.outlook.com/ v1, 11/29,2026] || N/A || Liu Changjie || FlexCAN based, CAN0 only
 |-
 !colspan="7" | Phase three
 |-
@@ -132,7 +134,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | PWM || 05/09,2026 || '''Merged''' || [https://lore.kernel.org/all/20260428-03-k3-pwm-drv-v2-0-a532bbe45556@kernel.org/ v2, 04/28,2026] || v7.2 || dlan ||
 |-
-| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261103-spacemit-soc-timer-v1-0-36722421db6e@linux.spacemit.com/ v1, 11/03,2026] || N/A || Troy ||
+| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261125-spacemit-soc-timer-v3-0-e6390f3ae4a6@linux.spacemit.com/ v3, 11/25,2026] || N/A || Troy ||
 |-
 | UART || 12/16,2025 || '''Merged''' || [https://lore.kernel.org/all/20251222-k3-basic-dt-v2-5-3af3f3cd0f8a@riscstar.com/ v2, 12/22,2025] || [https://github.com/torvalds/linux/commit/b5024e804ee06330486caf3087e1b0d91e3797a5 v7.0] || guodong ||
 |-
@@ -144,7 +146,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | DMA || 03/17,2026 || '''Merged''' || [https://lore.kernel.org/all/20260518-k3-pdma-v6-0-67fdf319a8f8@linux.spacemit.com/ v6, 05/18,2026] || v7.2 || Troy Mitchell ||
 |-
-|| eFuse (NVMEM) || 11/22,2026 || Review || [https://lore.kernel.org/linux-riscv/20261122173810.2409146-3-duge1256@gmail.com/ v3, 11/22,2026] || N/A || Jiayu Du || Provides calibration data for thermal
+| eFuse (NVMEM) || 11/06,2026 || Review || [https://lore.kernel.org/all/20261129144250.3212056-1-duge1256@gmail.com/ v4, 11/29,2026] || N/A || Jiayu Du || Provides calibration data for thermal
 |-
 !colspan="7" | Phase two
 |-
@@ -156,7 +158,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | SDHCI(SDIO) || 09/02,2026 || Review ||  [https://lore.kernel.org/all/20260902-07-k3-sdhci-fix-v1-0-b15c5d0f64fd@kernel.org v1, 09/02,2026] || N/A || dlan ||
 |-
-|  - || 09/02,2026 || Review ||  [https://lore.kernel.org/all/20260902-07-k3-sdhci-dts-v1-0-4e7909cf4233@kernel.org v1, 09/02,2026] || N/A || dlan ||
+|  - || 09/02,2026 || Review || [https://lore.kernel.org/all/20261125-07-k3-sdhci-dts-v2-0-a069659ba025@kernel.org v2, 11/25,2026] || N/A || dlan || tx delay DT property
 |-
 | GMAC(eth) || 01/20,2026 || '''Merged''' || [https://lore.kernel.org/all/20260316010041.164360-1-inochiama@gmail.com v10, 03/16,2026] ||[https://github.com/torvalds/linux/commit/30f0ba420ed3fb9a16d55523ae3c1b43a6f00e22 v7.1] || inochi ||
 |-
@@ -164,7 +166,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | USB3.0/PCIe DTS || 07/09,2026 || '''Merged''' || [https://lore.kernel.org/spacemit/20260709040415.977784-1-inochiama@gmail.com v1, 07/09,2026] || v7.2 || inochi ||
 |-
-| PCIe || 05/02,2026 || Review || [https://lore.kernel.org/spacemit/20260929083755.458238-1-inochiama@gmail.com/ v7, 09/29,2026] || N/A || inochi ||
+| PCIe || 05/02,2026 || Review || [https://lore.kernel.org/spacemit/20261125041523.242588-1-inochiama@gmail.com/ v8, 11/25,2026] || N/A || inochi ||
 |-
 | PCIe-Phy || 04/30,2026 || '''Merged''' || [https://lore.kernel.org/spacemit/20260703021024.495433-1-inochiama@gmail.com/ v2, 07/03,2026] || v7.3 || inochi ||
 |-
@@ -172,13 +174,13 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
-| UFS storage || 11/16,2026 || Review || [https://lore.kernel.org/spacemit/20261116-08-k3-ufs-support-v8-0-e3b256972dd4@kernel.org/ v8, 11/16,2026] || N/A || dlan ||
+| UFS storage || 07/02,2026 || Review || [https://lore.kernel.org/spacemit/20261128-08-k3-ufs-support-v9-0-d27deb096d1e@kernel.org/ v9, 11/28,2026] || N/A || dlan ||
 |-
 !colspan="7" | Phase three
 |-
 | Audio || 04/29,2026 || '''Merged''' || [https://lore.kernel.org/all/20260522-k3-i2s-v3-0-08e3eb811d93@linux.spacemit.com/ v1, 05/22,2026] || v7.2 || Troy Mitchell ||
 |-
-| Display || 11/21,2026 || Review || [https://lore.kernel.org/spacemit/20261121-k3-display-v3-0-ec419e8e96b8@gmail.com/ v3, 11/21,2026] || N/A || Cody Kang ||
+| Display || 07/25,2026 || Review || [https://lore.kernel.org/spacemit/20261129-k3-display-v4-0-ce6cf7988202@gmail.com/ v4, 11/29,2026] || N/A || Cody Kang || Saturn DPU + Innosilicon DP/eDP
 |-
 | GPU || 07/26,2026 || Review || [https://lore.kernel.org/spacemit/20260728010513.1627950-1-liangbaihui@linux.spacemit.com/ v3, 07/28,2026] || N/A || Baihui Liang ||
 |-
