@@ -49,7 +49,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | Clock || 08/31,2024 || '''Merged'''  || [https://lore.kernel.org/all/20250416135406.16284-1-heylenay@4d2.org/ v8, 04/16,2025] || [https://github.com/torvalds/linux/commit/49625c6e4d90a9221127c49a11eb8c95732bb690 v6.16] || haylen ||
 |-
-| Reset || 03/20,2025 || '''Merged''' || [https://lore.kernel.org/all/20250702113709.291748-1-elder@riscstar.com v12, 07/02,2025] || [https://github.com/torvalds/linux/commit/c479d7cf06c3d65532442fa368b058e05dbba1a2 v6.17] || Alex ||
+| Reset || 03/20,2025 || '''Merged''' || [https://lore.kernel.org/all/20250702113709.291748-1-elder@riscstar.com v12,&nbsp;07/02,2025] || [https://github.com/torvalds/linux/commit/c479d7cf06c3d65532442fa368b058e05dbba1a2 v6.17] || Alex ||
 |-
 | Power Domain || 09/18,2026 || Review || [https://lore.kernel.org/spacemit/20261118-04-k3-pm-support-v5-0-42394acdf3e3@kernel.org/ v5, 11/18,2026] || N/A || dlan || Shared K3 driver: genpd-based APMU power switches
 |-
@@ -79,7 +79,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | GMAC(eth) || 06/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20250914-net-k1-emac-v12-0-65b31b398f44@iscas.ac.cn v12, 09/14,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/net/ethernet/spacemit?h=linux-6.18.y&id=bfec6d7f2001c7470c3cd261ae65a3ba8737f226 v6.18] || dram ||
 |-
-| USB2.0 || 08/12,2026 || Review || [https://lore.kernel.org/spacemit/20260927-b4-spacemit-k1-usb2-v3-0-ce7095896039@linux.spacemit.com v3 09/27,2026] || N/A || Junzhong Pan ||
+| USB2.0 || 08/12,2026 || Review || [https://lore.kernel.org/spacemit/20260927-b4-spacemit-k1-usb2-v3-0-ce7095896039@linux.spacemit.com v3 09/27,2026] || N/A || Junzhong&nbsp;Pan ||
 |-
 | USB3.0 || 04/07,2025 || '''Merged''' || [https://lore.kernel.org/all/20250407-b4-k1-usb3-v3-2-v1-0-bf0bcc41c9ba@whut.edu.cn/ v1, 04/07,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/usb/dwc3/dwc3-generic-plat.c?h=linux-6.18.y&id=e0b6dc00c701e600e655417aab1e100b73de821a v6.18] || Ze ||
 |-
