@@ -180,7 +180,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 !colspan="7" | Phase three
 |-
-| Audio || 04/29,2026 || '''Merged''' || [https://lore.kernel.org/all/20260522-k3-i2s-v3-0-08e3eb811d93@linux.spacemit.com/ v1, 05/22,2026] || v7.2 || Troy Mitchell ||
+| Audio || 04/29,2026 || '''Merged''' || [https://lore.kernel.org/all/20260522-k3-i2s-v3-0-08e3eb811d93@linux.spacemit.com/ v1, 05/22,2026] || v7.2 || Troy&nbsp;Mitchell ||
 |-
 | Display || 07/25,2026 || Review || [https://lore.kernel.org/spacemit/20261129-k3-display-v4-0-ce6cf7988202@gmail.com/ v4, 11/29,2026] || N/A || Cody Kang || Saturn DPU + Innosilicon DP/eDP
 |-
