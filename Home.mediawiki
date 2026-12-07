@@ -57,7 +57,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | PWM || 04/11,2025  || '''Merged''' || [https://lore.kernel.org/all/20250429085048.1310409-1-guodong@riscstar.com/ v2, 04/29,2025] || [https://github.com/torvalds/linux/commit/27b5dfe4b4eaf490df6fa9d5d0bf95cd51abf563 v6.17] || guodong ||
 |-
-| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261125-spacemit-soc-timer-v3-0-e6390f3ae4a6@linux.spacemit.com/ v3, 11/25,2026] || N/A || Troy ||
+| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261204-spacemit-soc-timer-v5-0-c863b6ffc645@linux.spacemit.com/ v5, 12/04,2026] || N/A || Troy ||
 |-
 | UART || 04/11,2025 || '''Merged''' || [https://lore.kernel.org/all/20250411203828.1491595-2-elder@riscstar.com/ v4, 04/11,2025] || [https://github.com/torvalds/linux/commit/2c0594f9f0629a8b4d46e7e1bd069a0bafc2e350 v6.14] || Alex ||
 |-
@@ -134,7 +134,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | PWM || 05/09,2026 || '''Merged''' || [https://lore.kernel.org/all/20260428-03-k3-pwm-drv-v2-0-a532bbe45556@kernel.org/ v2, 04/28,2026] || v7.2 || dlan ||
 |-
-| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261125-spacemit-soc-timer-v3-0-e6390f3ae4a6@linux.spacemit.com/ v3, 11/25,2026] || N/A || Troy ||
+| Timer || 11/03,2026 || Review || [https://lore.kernel.org/spacemit/20261204-spacemit-soc-timer-v5-0-c863b6ffc645@linux.spacemit.com/ v5, 12/04,2026] || N/A || Troy ||
 |-
 | UART || 12/16,2025 || '''Merged''' || [https://lore.kernel.org/all/20251222-k3-basic-dt-v2-5-3af3f3cd0f8a@riscstar.com/ v2, 12/22,2025] || [https://github.com/torvalds/linux/commit/b5024e804ee06330486caf3087e1b0d91e3797a5 v7.0] || guodong ||
 |-
@@ -150,6 +150,8 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 !colspan="7" | Phase two
 |-
+|-
+| eSPI || 11/18,2026 || Review || [https://lore.kernel.org/linux-riscv/20261204042112.2985112-1-yang.wang@deepcomputing.io/ v2, 12/04,2026] ||  || Wang Yang || FML13V05 EC keyboard ||
 | PMIC(p1) || 01/22,2026 || '''Merged''' || [https://lore.kernel.org/all/20260206-spacemit-p1-v4-0-8f695d93811e@riscstar.com/ v4, 02/06,2026] || [https://github.com/torvalds/linux/commit/fbb4c52ccdcb4a612d2b7f800aa57090eeee16d7 v7.1] || guodong || bug fix
 |-
 | SDHCI(eMMC) || 01/21,2026 || '''Merged''' || [https://lore.kernel.org/all/20260122-07-k3-mmc-v2-0-3c3ffef25e94@kernel.org/ v2, 01/22,2026] || [https://github.com/torvalds/linux/commit/1e9f43a1dbefd3de45b97545e5773d2b52dc7f02 v7.1] || dlan ||
@@ -174,7 +176,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
-| UFS storage || 07/02,2026 || Review || [https://lore.kernel.org/spacemit/20261128-08-k3-ufs-support-v9-0-d27deb096d1e@kernel.org/ v9, 11/28,2026] || N/A || dlan ||
+| UFS storage || 07/02,2026 || Review || [https://lore.kernel.org/spacemit/20261203-08-k3-ufs-support-v10-0-d7120b1be330@kernel.org/ v10, 12/03,2026] || N/A || dlan ||
 |-
 !colspan="7" | Phase three
 |-
