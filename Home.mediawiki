@@ -150,8 +150,8 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 !colspan="7" | Phase two
 |-
+| eSPI || 11/18,2026 || Review || [https://lore.kernel.org/linux-riscv/20261204042112.2985112-1-yang.wang@deepcomputing.io/ v2, 12/04,2026] || N/A || Wang Yang || FML13V05 EC keyboard
 |-
-| eSPI || 11/18,2026 || Review || [https://lore.kernel.org/linux-riscv/20261204042112.2985112-1-yang.wang@deepcomputing.io/ v2, 12/04,2026] ||  || Wang Yang || FML13V05 EC keyboard ||
 | PMIC(p1) || 01/22,2026 || '''Merged''' || [https://lore.kernel.org/all/20260206-spacemit-p1-v4-0-8f695d93811e@riscstar.com/ v4, 02/06,2026] || [https://github.com/torvalds/linux/commit/fbb4c52ccdcb4a612d2b7f800aa57090eeee16d7 v7.1] || guodong || bug fix
 |-
 | SDHCI(eMMC) || 01/21,2026 || '''Merged''' || [https://lore.kernel.org/all/20260122-07-k3-mmc-v2-0-3c3ffef25e94@kernel.org/ v2, 01/22,2026] || [https://github.com/torvalds/linux/commit/1e9f43a1dbefd3de45b97545e5773d2b52dc7f02 v7.1] || dlan ||
