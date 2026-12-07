@@ -142,7 +142,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | QSPI || 05/19,2026 || '''Merged''' || [https://lore.kernel.org/all/177939697296.58022.13134350906146797210.b4-ty@b4/ v2, 05/21,2026] || v7.2 || He Zhengyu ||
 |-
-| RTC(p1) || 06/21,2025 || '''Merged''' || [https://lore.kernel.org/all/20250825172057.163883-5-elder@riscstar.com/ v13, 08/25,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/rtc/rtc-spacemit-p1.c?h=linux-6.18.y&id=a6de182daa2b1a627d88a594526a0db4ac1e396e v6.18] || Alex || No wakeup source supported
+| RTC(p1) || 06/21,2025 || '''Merged''' || [https://lore.kernel.org/all/20250825172057.163883-5-elder@riscstar.com/ v13,&nbsp;08/25,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/rtc/rtc-spacemit-p1.c?h=linux-6.18.y&id=a6de182daa2b1a627d88a594526a0db4ac1e396e v6.18] || Alex || No wakeup source supported
 |-
 | DMA || 03/17,2026 || '''Merged''' || [https://lore.kernel.org/all/20260518-k3-pdma-v6-0-67fdf319a8f8@linux.spacemit.com/ v6, 05/18,2026] || v7.2 || Troy Mitchell ||
 |-
