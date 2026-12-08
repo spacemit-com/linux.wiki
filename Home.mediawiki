@@ -83,7 +83,9 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | USB3.0 || 04/07,2025 || '''Merged''' || [https://lore.kernel.org/all/20250407-b4-k1-usb3-v3-2-v1-0-bf0bcc41c9ba@whut.edu.cn/ v1, 04/07,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/usb/dwc3/dwc3-generic-plat.c?h=linux-6.18.y&id=e0b6dc00c701e600e655417aab1e100b73de821a v6.18] || Ze ||
 |-
-| PCIe || 08/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20251013153526.2276556-1-elder@riscstar.com v2, 10/13,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/pci/controller/dwc/pcie-spacemit-k1.c?id=ff64e078e45faee50cc6ca7900a3520e8ff1c79e v6.19] || Alex ||
+| PCIe || 08/13,2025 || '''Merged''' || [https://lore.kernel.org/all/176339133088.9268.13766811346004998135.b4-ty@kernel.org v6, 11/13,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/drivers/pci/controller/dwc/pcie-spacemit-k1.c?id=ff64e078e45faee50cc6ca7900a3520e8ff1c79e v6.19] || Alex ||
+|-
+| PCIe phy || 08/13,2025 || '''Merged''' || [https://lore.kernel.org/all/20251218151235.454997-1-elder@riscstar.com v7, 12/18,2025] || [https://git.kernel.org/pub/scm/linux/kernel/git/stable/linux.git/commit/?id=57e920b92724dd568526990c04e79ed54241c5fc v7.0] || Alex ||
 |-
 | Thermal || 11/27,2025 || '''Merged''' || [https://lore.kernel.org/spacemit/20260427-k1-thermal-v5-0-df39187480ed@mailbox.org/ v5, 04/27,2026] || v7.2 || Wu Shuwei ||
 |-
