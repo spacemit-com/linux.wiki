@@ -91,7 +91,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | Cpufreq || 03/08,2026 || '''Merged'''|| [https://lore.kernel.org/spacemit/20260626-shadow-deps-v4-0-bba9831f2f1d@mailbox.org/ v4, 06/26,2026] || [https://github.com/torvalds/linux/commit/736d655c842f4d782d43e6e0461e9a2cd59fc39a v7.2] || Wu Shuwei ||
 |-
-| CAN || 11/29,2026 || Review || [https://lore.kernel.org/all/CH5PR19MB9971562362288E6AE5F4F4B596AC4F2@CH5PR19MB997156.namprd19.prod.outlook.com/ v1, 11/29,2026] || N/A || Liu Changjie || FlexCAN based, CAN0 only
+| CAN || 11/29,2026 || '''Queued''' || [https://lore.kernel.org/all/CH5PR19MB9971562362288E6AE5F4F4B596AC4F2@CH5PR19MB997156.namprd19.prod.outlook.com/ v1, 11/29,2026] || N/A || Liu Changjie || FlexCAN based, CAN0 only
 |-
 !colspan="7" | Phase three
 |-
@@ -140,7 +140,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | UART || 12/16,2025 || '''Merged''' || [https://lore.kernel.org/all/20251222-k3-basic-dt-v2-5-3af3f3cd0f8a@riscstar.com/ v2, 12/22,2025] || [https://github.com/torvalds/linux/commit/b5024e804ee06330486caf3087e1b0d91e3797a5 v7.0] || guodong ||
 |-
-| SPI || 07/17,2026 || '''Merged'''|| [https://lore.kernel.org/spacemit/20260717-k3-com260-spi-v7-2-rc2-b4-preview-20260716-v1-0-969a1b0f783f@gmail.com/T/#m801bad61ad832524f5bc05946852381a641a57a1 v1, 07/17,2026] || [https://github.com/torvalds/linux/commit/6389eaf11d6cd3a66d10d0a5ea9cd91f242ccba2 v7.2] || Zhenyu He ||
+| SPI || 07/17,2026 || '''Merged'''|| [https://lore.kernel.org/spacemit/20260717-k3-com260-spi-v7-2-rc2-b4-preview-20260716-v1-0-969a1b0f783f@gmail.com/ v1, 07/17,2026] || [https://github.com/torvalds/linux/commit/6389eaf11d6cd3a66d10d0a5ea9cd91f242ccba2 v7.2] || Zhenyu He ||
 |-
 | QSPI || 05/19,2026 || '''Merged''' || [https://lore.kernel.org/all/177939697296.58022.13134350906146797210.b4-ty@b4/ v2, 05/21,2026] || [https://github.com/torvalds/linux/commit/c7d6ed1ebb133a68fd4aadbe959f5b0e5a2d7e40 v7.2] || He Zhengyu ||
 |-
@@ -162,7 +162,7 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 |-
 | SDHCI(SDIO) || 09/02,2026 || Review ||  [https://lore.kernel.org/all/20260902-07-k3-sdhci-fix-v1-0-b15c5d0f64fd@kernel.org v1, 09/02,2026] || N/A || dlan ||
 |-
-|  - || 09/02,2026 || Review || [https://lore.kernel.org/all/20261125-07-k3-sdhci-dts-v2-0-a069659ba025@kernel.org v2, 11/25,2026] || N/A || dlan || tx delay DT property
+|  - || 09/02,2026 || '''Queued''' || [https://lore.kernel.org/all/20261125-07-k3-sdhci-dts-v2-0-a069659ba025@kernel.org v2, 11/25,2026] || N/A || dlan || tx delay DT property
 |-
 | GMAC(eth) || 01/20,2026 || '''Merged''' || [https://lore.kernel.org/all/20260316010041.164360-1-inochiama@gmail.com v10, 03/16,2026] ||[https://github.com/torvalds/linux/commit/30f0ba420ed3fb9a16d55523ae3c1b43a6f00e22 v7.1] || inochi ||
 |-
@@ -181,6 +181,8 @@ The branch starting with 'k3/' prefix are used for individual feature or testing
 | Cpufreq || m/d || N/A || x || N/A || - ||
 |-
 | UFS storage || 07/02,2026 || Review || [https://lore.kernel.org/linux-riscv/20261210-08-k3-ufs-support-v11-0-de2596340591@kernel.org/ v11, 12/10,2026] || N/A || dlan ||
+|-
+| CAN || 12/19,2026 || Review || [https://lore.kernel.org/linux-riscv/20261219-k3-flexcan-v1-0-420f5025a676@gmail.com/ v1, 12/19,2026] || N/A || Peng Shun || Five K3 AP CAN controllers
 |-
 !colspan="7" | Phase three
 |-
